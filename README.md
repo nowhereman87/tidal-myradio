@@ -12,7 +12,7 @@ Disclaimer: This project was conceived, guided, and tested by me, with code, scr
 3. [Curation, Deduplication & Quality Filters](#curation-deduplication--quality-filters)
 4. [Configuration Reference (`config.toml`)](#configuration-reference-configtoml)
 5. [Last.fm Integration (4 Modes & Fallback Chain)](#lastfm-integration-4-modes--fallback-chain)
-6. [Quick Start, CLI Flags & Automatic Scheduling](#quick-start-cli-flags--automatic-scheduling)
+6. [Quick guide, how to run, CLI Flags & Automatic Scheduling](#quick-guide-how-to-run-cli-flags--automatic-scheduling)
 7. [Security, Privacy & Transparency](#security-privacy--transparency)
 8. [Credits, Ecosystem & License](#credits-ecosystem--license)
 
@@ -115,17 +115,29 @@ Configure Last.fm under `[lastfm]` (`enabled = true` or `false`). Last.fm acts a
 
 ---
 
-## Quick Start, CLI Flags & Automatic Scheduling
+## Quick guide, how to run, CLI Flags & Automatic Scheduling
 
-### Linux
-```bash
-./start.sh
-./install_daily.sh
-```
-`./start.sh` creates `.venv`, installs `requirements.txt`, creates `config.toml` from `config.example.toml` if missing, and launches `my_radio.py`. `./install_daily.sh` installs a `systemd` user service and timer (`Persistent=true`, `RandomizedDelaySec=5m`) reading `schedule_interval_hours` and `schedule_daily_at` from `config.toml` (or accepting `<interval_hours> <HH:MM>` as arguments).
+# First Steps
 
-### Windows (requires Python 3)
-Double-click `start.bat` to set up `.venv`, `config.toml`, and run the generator, or double-click `install_daily_win.bat` to configure the Windows Task Scheduler task (`TidalMyRadioDaily`).
+1. Go to the **Releases** section on the right side of this repository and download **`tidal-my-radio-release.zip`**.
+2. **Extract (unzip) the archive** to a folder on your computer. You will get a `tidal-my-radio` folder containing all the scripts and files.
+3. Open that extracted `tidal-my-radio` folder and run the starter file for your system:
+
+* **On Linux:** open a terminal inside the extracted `tidal-my-radio` folder and run:
+     ```bash
+     start.sh install_daily.sh
+     ./start.sh
+     ```
+*(If you get a "Permission denied" error depending on how you extracted the ZIP, run `chmod +x start.sh install_daily.sh` first. 
+
+On your first run, the script creates a local Python environment (`.venv`), creates a starter `config.toml` file, and opens your browser so you can log in to your **TIDAL** account.
+
+* To enable automatic scheduled runs afterwards, run `./install_daily.sh`.
+*  `./install_daily.sh` installs a `systemd` user service and timer (`Persistent=true`, `RandomizedDelaySec=5m`) reading `schedule_interval_hours` and `schedule_daily_at` from `config.toml` (or accepting `<interval_hours> <HH:MM>` as arguments).
+
+### Windows (requires Python 3 installed on the system)
+Double-click `start.bat` to set up `.venv`, `config.toml` and run the generator. 
+* double-click `install_daily_win.bat` to configure the Windows Task Scheduler task if you want automatic scheduled runs (`TidalMyRadioDaily`).
 
 ### CLI Flags
 * `--login`: Authenticates with TIDAL and exits.
