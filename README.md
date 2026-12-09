@@ -112,12 +112,19 @@ Configure Last.fm under `[lastfm]` (`enabled = true` or `false`). Last.fm acts a
 4. **Saved Local Profile HTML / Snapshot (`profile_filename`):**
    * Parses a locally saved Last.fm profile snapshot (such as `mylastfmprofile.html`, `.htm`, `.txt`, or `.mhtml`) placed in the project folder.
    * Works offline, in addition to or as a fallback alongside API/CSV sources, extracting top artists and tracks directly from the saved page.
+  
+#### How to Export Your Last.fm History as `scrobbles.csv`
+You do not need an API key or a login to export your public scrobble history (just make sure your recent listening history is set to public in your Last.fm privacy settings):
+
+1. **[Last.fm to CSV](https://benjaminbenben.com/lastfm-to-csv/)** *(fastest)* — Enter your Last.fm username, wait for the export to finish, and download the `.csv` file.
+2. **[Last.fm Stats](https://lastfmstats.com/)** — Enter your username to load your stats, then use the **Export** button to save your scrobbles as a `.csv` file.
+3. **Official Last.fm Data Export** — Go to your Last.fm **Settings → Privacy** page and request your personal data archive directly from Last.fm.
+
+Once downloaded, rename the file to `scrobbles.csv` (or update `csv_filename` in `config.toml`) and place it inside the `tidal-my-radio` folder.
 
 ---
 
 ## Quick guide, how to run, CLI Flags & Automatic Scheduling
-
-# First Steps
 
 1. Go to the **Releases** section on the right side of this repository and download **`tidal-my-radio-release.zip`**.
 2. **Extract (unzip) the archive** to a folder on your computer. You will get a `tidal-my-radio` folder containing all the scripts and files.
