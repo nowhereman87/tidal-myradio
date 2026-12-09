@@ -148,9 +148,14 @@ Double-click `start.bat` to set up `.venv`, `config.toml`, and run the generator
 
 * **Author & Maintainer:** Matias Celentano (`tidal-my-radio`).
 * (If you find this tool useful and it helps you better enjoy your music library, you can make a small donation here:
-https://ko-fi.com/maticel ;
+  https://ko-fi.com/maticel ;
 Thank you so much for your help—it means a lot to me. Greetings from Argentina!)
 
 * **Key Dependencies:** Built on `tidalapi` for TIDAL session/playlist management, `pylast` for Last.fm API access, and `beautifulsoup4` for local HTML profile parsing.
 * **Ecosystem & Integration Notes:** Designed cleanly and modularly so it can be run standalone, forked, or adapted/integrated into desktop or media ecosystems such as **Tidaluna** (for example, as a background playlist/radio generator or plugin/worker).
 * **Recommended License — MIT License:** Permissive, clear, and widely compatible with open-source desktop tools and plugins, allowing free use, modification, distribution, and integration with attribution.
+  
+## Disclaimer
+
+`tidal-my-radio` is an independent, non-commercial, open-source hobby project created for personal use and community sharing. It is **not affiliated with, endorsed by, sponsored by, or officially connected with TIDAL or Last.fm**. All product names, trademarks, and registered trademarks are the property of their respective owners.
+
