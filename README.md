@@ -1,5 +1,5 @@
 # My Radio for Tidal
-Portable daily personalized radio-like playlist generator for TIDAL. It builds and updates up to four distinct playlists directly in your TIDAL account combining your saved albums, playlists, favorite tracks, rediscovered deep cuts, smart curation rules, and optional Last.fm history reinforcement.
+Portable daily personalized radio-like playlist generator for TIDAL. Linux and Windows lightweight script that builds and updates up to four distinct playlists directly in your TIDAL account combining your saved albums, playlists, favorite tracks, rediscovered deep cuts, smart curation rules, and optional Last.fm history reinforcement.
 
 Disclaimer: This project was conceived, guided, and tested by me, with code, scripts, and documentation written by AI (Gemini). All curation logic, configuration choices, and real-world runs were reviewed and validated in practice to ensure reliability and transparency.
 
@@ -134,8 +134,9 @@ On your first run, the script creates a local Python environment (`.venv`), crea
 
 * To enable automatic scheduled runs afterwards, run `./install_daily.sh`.
 *  `./install_daily.sh` installs a `systemd` user service and timer (`Persistent=true`, `RandomizedDelaySec=5m`) reading `schedule_interval_hours` and `schedule_daily_at` from `config.toml` (or accepting `<interval_hours> <HH:MM>` as arguments).
+  
 
-### Windows (requires Python 3 installed on the system)
+# **On Windows:** (requires Python 3 installed on the system)
 Double-click `start.bat` to set up `.venv`, `config.toml` and run the generator. 
 * double-click `install_daily_win.bat` to configure the Windows Task Scheduler task if you want automatic scheduled runs (`TidalMyRadioDaily`).
 
