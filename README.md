@@ -110,7 +110,8 @@ Configure Last.fm under `[lastfm]` (`enabled = true` or `false`). Last.fm acts a
 3. **Public Web Profile Mode (`mode = "web"`):**
    * Fetches and parses the public Last.fm profile page for `username` when API access is unavailable, rate-limited, or unconfigured.
 4. **Saved Local Profile HTML / Snapshot (`profile_filename`):**
-   * Parses a locally saved Last.fm profile snapshot (such as `mylastfmprofile.html`, `.htm`, `.txt`, or `.mhtml`) placed in the project folder.
+   * Just save your Last.fm profile page from your browser (Ctrl+S) into the folder and it parses your top artists/tracks offline.
+   * Parses a locally saved Last.fm web page profile snapshot (such as `mylastfmprofile.html`, `.htm`, `.txt`, or `.mhtml`) placed in the project folder.
    * Works offline, in addition to or as a fallback alongside API/CSV sources, extracting top artists and tracks directly from the saved page.
   
 #### How to Export Your Last.fm History as `scrobbles.csv`
